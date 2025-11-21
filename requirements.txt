@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch
+transformers
+accelerate
+datasets
+moviepy
+librosa
+demucs
+pip install transformers==4.38.2 => pip install protobuf => pip install sentencepiece
+pip install soundfile
+pip uninstall torch torchvision torchaudio -y
+pip cache purge
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+huggingface-cli login

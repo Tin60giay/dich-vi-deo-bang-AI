@@ -1,0 +1,18 @@
+# Bo qua thu muc model va video nang
+models/
+videos/
+outputs/
+data/
+
+# Bo qua cac file nen va file ao
+*.zip
+*.rar
+*.exe
+*.dll
+*.gguf
+__pycache__/
+
+# Chan file am thanh
+audios/
+*.wav
+*.mp3
